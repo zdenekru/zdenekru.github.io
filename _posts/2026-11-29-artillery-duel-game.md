@@ -7,7 +7,7 @@ image:
   path: /assets/img/artillery-duel/ad1monochromatic.png
 ---
 
-A simple game of artillery pieces fighting each other in a web browser, with "hot seat" multiplayer. [Link to the game.](https://zdenekru.github.io/artillery-duel/)
+A simple game of artillery pieces fighting each other in a web browser, with "hot seat" multiplayer. [Play the game](https://zdenekru.github.io/artillery-duel/) or check out the [source code on GitHub](https://github.com/zdenekru/artillery-duel).
 
 **Disclaimer:** This game was made with Claude Opus 5.5 Medium.
 
@@ -27,7 +27,7 @@ To commemorate good ol' Scorched Earth and try out Claude, I made a spiritual su
 
 ## 2. Gameplay
 
-You can either play the game on my github.io page, or run it locally with these commands (you need Git and Python 3):
+You can either play the game on [my github.io page](https://zdenekru.github.io/artillery-duel/), or download it from the [GitHub repository](https://github.com/zdenekru/artillery-duel) and run it locally with these commands (you need Git and Python 3):
 
 ```bash
 git clone https://github.com/zdenekru/artillery-duel.git

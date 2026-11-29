@@ -1,0 +1,172 @@
+:root {
+  --bg: #07070d;
+  --panel: rgba(14, 14, 26, 0.93);
+  --line: #3a3a5a;
+  --text: #e8e8f0;
+  --dim: #9a9ab8;
+  --accent: #ffd24a;
+  --danger: #ff6a5a;
+  --btn: #26264a;
+  --btn-hover: #34346a;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: bold 13px/1.45 "Courier New", ui-monospace, Menlo, Consolas, monospace;
+  overflow: hidden;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#screen {
+  display: block;
+  background: #000;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  touch-action: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  padding: 16px;
+  overflow: auto;
+  background: rgba(4, 4, 10, 0.25);
+}
+.overlay.dim { background: rgba(4, 4, 10, 0.6); }
+.overlay[hidden] { display: none; }
+
+.panel {
+  margin: auto;
+  width: 100%;
+  max-width: 760px;
+  padding: 16px 20px;
+  background: var(--panel);
+  border: 2px solid var(--line);
+  box-shadow: 4px 4px 0 #000;
+}
+.panel.small { max-width: 460px; }
+
+.logo {
+  display: block;
+  margin: 0 auto 4px;
+  max-width: 100%;
+  image-rendering: pixelated;
+}
+
+.sub, .foot, .hint { color: var(--dim); font-weight: normal; }
+.sub { text-align: center; margin: 0 0 12px; }
+.foot { margin: 12px 0 0; font-size: 12px; }
+.error { color: var(--danger); min-height: 1em; margin: 6px 0; white-space: pre-wrap; word-break: break-word; }
+
+h2 { margin: 0 0 6px; color: var(--accent); text-transform: uppercase; font-size: 18px; }
+h3 { margin: 12px 0 4px; color: var(--accent); text-transform: uppercase; font-size: 13px; }
+
+button, select, input, textarea {
+  font: inherit;
+  color: var(--text);
+}
+
+button {
+  padding: 6px 12px;
+  background: var(--btn);
+  border: 2px solid var(--line);
+  box-shadow: 2px 2px 0 #000;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+button:hover, button:focus-visible { background: var(--btn-hover); border-color: var(--accent); outline: none; }
+button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #000; }
+button.big {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  font-size: 16px;
+  color: #1a1206;
+  background: var(--accent);
+  border-color: #fff0b0;
+}
+button.big:hover, button.big:focus-visible { background: #ffe07a; }
+
+select, input, textarea {
+  background: #0c0c18;
+  border: 2px solid var(--line);
+  padding: 3px 4px;
+  max-width: 100%;
+}
+select:focus, input:focus, textarea:focus { border-color: var(--accent); outline: none; }
+textarea { width: 100%; font-size: 11px; font-weight: normal; resize: vertical; }
+
+.quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.table-wrap { overflow-x: auto; }
+table.players { width: 100%; border-collapse: collapse; }
+table.players th { text-align: left; color: var(--dim); font-weight: normal; padding: 2px 4px; text-transform: uppercase; font-size: 11px; }
+table.players td { padding: 3px 4px; white-space: nowrap; }
+table.players input { width: 9.5em; }
+table.players tr.off td:not(:nth-child(4)) { opacity: 0.35; }
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 4px;
+  vertical-align: middle;
+  border: 1px solid #000;
+  box-shadow: 1px 1px 0 #000;
+}
+
+.opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 6px 12px;
+  margin: 8px 0 6px;
+}
+.opts label { display: flex; flex-direction: column; gap: 2px; }
+.opts label span { color: var(--dim); font-weight: normal; font-size: 11px; text-transform: uppercase; }
+
+details { margin-top: 12px; border-top: 2px solid var(--line); padding-top: 8px; }
+summary { cursor: pointer; color: var(--accent); text-transform: uppercase; }
+details p { font-weight: normal; }
+table.keys { border-collapse: collapse; font-weight: normal; }
+table.keys td { padding: 2px 10px 2px 0; vertical-align: top; }
+kbd {
+  display: inline-block;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  background: #0c0c18;
+  font: inherit;
+  white-space: nowrap;
+}
+
+.stack { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.version {
+  position: fixed;
+  right: 6px;
+  bottom: 4px;
+  color: #44445a;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.noscript { padding: 20px; text-align: center; }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Artillery Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="screen" width="640" height="360" aria-label="Artillery Duel game screen"></canvas>
+</div>
+
+<div id="menu" class="overlay" hidden></div>
+
+<div id="pause" class="overlay dim" hidden>
+  <div class="panel small" role="dialog" aria-labelledby="pause-title">
+    <h2 id="pause-title">Paused</h2>
+    <p id="pause-info" class="hint"></p>
+    <div class="stack">
+      <button id="resume-btn" type="button">Resume</button>
+      <button id="help-btn" type="button">Controls</button>
+      <button id="mute-btn" type="button">Sound: on</button>
+      <button id="restart-btn" type="button">Restart same map</button>
+      <button id="report-btn" type="button">Bug report</button>
+      <button id="quit-btn" type="button">Quit to menu</button>
+    </div>
+    <div id="report-box" hidden>
+      <p class="hint">Describe what happened, then paste this text in your message:</p>
+      <textarea id="report-text" rows="8" readonly aria-label="Bug report"></textarea>
+      <p id="report-status" class="hint"></p>
+    </div>
+  </div>
+</div>
+
+<div id="error" class="overlay dim" hidden>
+  <div class="panel small" role="alertdialog" aria-labelledby="err-title">
+    <h2 id="err-title">Something went wrong</h2>
+    <p id="err-msg" class="error"></p>
+    <p class="hint">Please send this report to the developer:</p>
+    <textarea id="err-report" rows="8" readonly aria-label="Error report"></textarea>
+    <p id="err-status" class="hint"></p>
+    <div class="row">
+      <button id="err-copy" type="button">Copy report</button>
+      <button id="err-continue" type="button">Try to continue</button>
+      <button id="err-menu" type="button">Back to menu</button>
+    </div>
+  </div>
+</div>
+
+<div id="version" class="version"></div>
+
+<noscript><p class="noscript">Artillery Duel needs JavaScript.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

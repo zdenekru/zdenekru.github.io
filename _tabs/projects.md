@@ -122,4 +122,40 @@ self-hosted services, monitoring and infrastructure automation.
 
 </div>
 
+<!-- Artillery Duel Project -->
+<div style="border:1px solid #2e2e2e; border-radius:10px; padding:20px;">
+
+<h3>💥 Artillery Duel</h3>
+
+<p>
+A turn-based <b>browser artillery game</b> in the spirit of Scorched Earth, with hot-seat multiplayer, CPU opponents and a green CRT "War Games" mode.
+</p>
+
+<p>
+<i class="fab fa-js"></i> JavaScript  
+<i class="fab fa-html5"></i> HTML5 Canvas  
+<i class="fas fa-users"></i> Hot-seat  
+<i class="fas fa-robot"></i> AI
+</p>
+
+<p>
+<a href="https://zdenekru.github.io/artillery-duel/">
+<i class="fas fa-gamepad"></i> Play in Browser
+</a>
+</p>
+
+<p>
+<a href="{% post_url 2026-11-29-artillery-duel-game %}">
+<i class="fas fa-book"></i> Article
+</a>
+</p>
+
+<p>
+<a href="https://github.com/zdenekru/artillery-duel">
+<i class="fab fa-github"></i> GitHub Repository
+</a>
+</p>
+
+</div>
+
 </div>

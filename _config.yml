@@ -146,7 +146,7 @@ pwa:
     # shares the same domain name as the current website.
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
-      - "/games" # games update often; always load the latest version
+      - "/artillery-duel" # separate repo on this domain (game updates often; always load the latest)
 
 paginate: 10
 
@@ -193,10 +193,6 @@ defaults:
     values:
       layout: page
       permalink: /:title/
-  - scope:
-      path: "games" # unlisted playtest builds: keep them out of the sitemap
-    values:
-      sitemap: false
 
 sass:
   style: compressed
@@ -221,8 +217,6 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
-  - games/artillery-duel/tests
-  - games/artillery-duel/README.md
 
 jekyll-archives:
   enabled: [categories, tags]

@@ -52,8 +52,8 @@ The game itself is pretty straightforward. Use the Left and Right arrow keys to 
 At any time you can press "H" for the help overlay, or "G" to switch between the pixel art and monochromatic styles. Esc pauses the game.
 
 <div style="display: flex; gap: 10px;">
-  <img src="/assets/img/artillery-duel/ad1monochromatic.png" alt="Battle in War Games style" style="width: 50%;">
-  <img src="/assets/img/artillery-duel/ad2pixelart.png" alt="Battle in pixel art style" style="width: 50%;">
+  <div style="flex: 1; min-width: 0;"><img src="/assets/img/artillery-duel/ad1monochromatic.png" alt="Battle in War Games style" style="width: 100%;"></div>
+  <div style="flex: 1; min-width: 0;"><img src="/assets/img/artillery-duel/ad2pixelart.png" alt="Battle in pixel art style" style="width: 100%;"></div>
 </div>
 
 ## 3. Technical details
